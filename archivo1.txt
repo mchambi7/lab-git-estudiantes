@@ -1,1 +1,2 @@
 contenido para el archivo1
+segundo texto para el archivo1
